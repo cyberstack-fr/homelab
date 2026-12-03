@@ -13,6 +13,13 @@ d'expérience reproductibles.
 
 ### Cryptographie post-quantique
 
+- [Informatique quantique : du qubit à l'apprentissage (404CTF, DGSE)](writeups/quantique-404/) —
+  Série complète : fondamentaux quantiques (portes, mesure, intrication),
+  implémentation de l'algorithme de Shor (factorisation RSA : QFT, extraction
+  de période), optimisation d'états (fidélité 100 % en 3 portes sur 5), et
+  entraînement d'un classifieur quantique (QML) jusqu'à 100 % de précision.
+  Sans données ni cibles réelles.
+
 - [Cryptographie et apprentissage quantiques](writeups/quantique-404/) —
   Implémentation de l'algorithme de Shor (factorisation RSA complète : QFT,
   exponentiation modulaire, extraction de période), optimisation d'états
