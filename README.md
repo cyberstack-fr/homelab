@@ -12,9 +12,16 @@ d'expérience reproductibles.
 - `writeups/` — retours d'expérience.
 
 ### Cryptographie post-quantique
+
 - [Factorisation RSA par l'algorithme de Shor](writeups/shor-rsa/) —
   Implémentation complète de l'algorithme quantique de Shor (QFT, exponentiation
   modulaire) aboutissant au déchiffrement d'un message RSA. Sans données ni cibles réelles.
+  
+- [Cryptographie quantique (404CTF, DGSE)](writeups/quantique-404/) —
+  Implémentation de l'algorithme de Shor (factorisation RSA complète : QFT,
+  exponentiation modulaire, extraction de période) et optimisation d'états
+  quantiques (fidélité cible atteinte en 3 portes sur 5 autorisées). Sans
+  données ni cibles réelles.
 
 
 ## Voir aussi
