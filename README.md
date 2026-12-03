@@ -1,41 +1,28 @@
-# AI Lab — Cyberstack
+# Home Lab — Cyberstack
 
-Conception de systèmes d'IA **locaux et souverains** pour les TPE/PME,
-sur un socle d'ingénierie maîtrisé de bout en bout : gouvernance,
-conformité (RGPD, AI Act, CRA) et sécurité technique.
+Atelier d'infrastructure et d'expérimentation cyber : virtualisation,
+durcissement, supervision et pratique offensive encadrée (labs, challenges).
 
-## Ce que je fais
+## Pourquoi ce lab
 
-- **Conseil cyber** : audit, durcissement, gouvernance pour TPE/PME
-- **Systèmes d'IA internes** : étude du besoin métier, conception,
-  interface, déploiement local — les données ne sortent pas de l'entreprise
-- **Conformité** : AIPD, exigences AI Act, Cyber Resilience Act
-- **Formation** : sensibilisation et conformité cyber pour les équipes
-  et les organismes de formation (GRC, réglementation)
+Ce dépôt documente un socle technique maîtrisé de bout en bout :
+configurations réelles, choix de durcissement commentés, et retours
+d'expérience reproductibles.
 
-## Pourquoi un IA souveraine
+## Contenu
 
-- **Souveraineté** : modèles locaux, pas de SaaS opaque
-- **Conformité** : RGPD, AIPD, AI Act — exigences intégrées dès la conception
-- **Pérennité** : pas d'abonnement black-box, un système que l'entreprise garde
+- `configs/` — configurations durcies et annotées (nftables, SSH...)
+- `cyber/` — projets et expérimentations cyber
+- `writeups/` — retours d'expérience (sans données ni cibles réelles)
+- `docs/` — schémas d'architecture et choix de setup
 
-## Systèmes d'IA
-### SystèmeCe qu'il fait
-< CyberGuard IA : Détecte les incidents sur votre controleur de domaine et alerte automatiquement les équipes cyber.>
-< Assistant IA local : Assistant conversationnel avec LLM local, les données ne sortent pas de l'entreprise.>
-Interface graphique complète, exécution locale, données maîtrisées.
+## Voir aussi
 
-→ [Détails du projet](projects/<nom>/)
+- [IA-lab](https://github.com/cyberstack-fr/IA-lab) — systèmes d'IA Cyberstack
+- [Cyberstack](https://www.cyberstack.fr) — conseil cyber et IA pour TPE/PME
 
-## Travaux en cours
+## Avertissement
 
-- <Projet 2> — <une ligne>
-- <Projet 3> — <une ligne>
-
-## Méthodologie
-
-Chaque projet suit le même fil : besoin → méthodo → conception →
-audit → conformité. Voir [docs/](docs/).
-
----
-**Cyberstack** — conseil cyber et IA pour TPE/PME · [cyberstack.fr](https://www.cyberstack.fr)
+Contenu volontairement sanitized : aucune IP réelle, aucun secret,
+aucune configuration de production. Tout ce qui est publié est
+pédagogique et reproductible dans un cadre légal (labs et plateformes dédiées).
