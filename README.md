@@ -9,7 +9,7 @@ configurations réelles, choix de durcissement commentés, et retours
 d'expérience reproductibles.
 
 ## Contenu
-- `writeups/` — retours d'expérience (sans données ni cibles réelles)
+- `writeups/` — retours d'expérience.
 
 ### Cryptographie post-quantique
 - [Factorisation RSA par l'algorithme de Shor](writeups/shor-rsa/) —
