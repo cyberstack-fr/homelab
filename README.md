@@ -5,7 +5,7 @@ Atelier d'infrastructure et d'expérimentation cyber.
 ## Pourquoi ce lab
 
 Pour documenter un socle technique maîtrisé de bout en bout :
-configurations réelles, choix de durcissement commentés, et retours
+configurations réelles, choix commentés, et retours
 d'expérience reproductibles.
 
 ## Contenu
