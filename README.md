@@ -4,7 +4,7 @@ Atelier d'infrastructure et d'expérimentation cyber.
 
 ## Pourquoi ce lab
 
-Ce dépôt documente un socle technique maîtrisé de bout en bout :
+Pour documenter un socle technique maîtrisé de bout en bout :
 configurations réelles, choix de durcissement commentés, et retours
 d'expérience reproductibles.
 
