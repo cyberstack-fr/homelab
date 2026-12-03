@@ -43,7 +43,12 @@ d'expérience reproductibles.
   exponentiation modulaire, extraction de période) et optimisation d'états
   quantiques (fidélité cible atteinte en 3 portes sur 5 autorisées). Sans
   données ni cibles réelles.
-
+  
+- [QKD : distribution quantique de clés (série CyberQ)](writeups/qkd-cyberq/) —
+  Simulations complètes du protocole BB84 : construction de clé partagée,
+  détection d'interception (Eve) par le QBER, correction d'erreurs Cascade,
+  amplification de confidentialité, et simulation à l'échelle (10 000 bits).
+  Sans données ni cibles réelles.
 
 ## Voir aussi
 
