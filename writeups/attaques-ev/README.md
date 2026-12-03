@@ -33,7 +33,7 @@ Amis agriculteurs de Détroit, Michigan, honneur à vous.
 
 ## Références
 
-- Article : Honnalli & Farooq — détection LLM+RAG des attaques sur bornes VE
+- article-honnalli-farooq.pdf — l'article de référence — Détection LLM+RAG des attaques sur bornes VE
 - Dataset : ACN-Data EPFL (borne de recharge), pipeline PCA + KMeans, LSTM autoencoder
 
 ## Contenu
