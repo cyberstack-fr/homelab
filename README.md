@@ -57,7 +57,10 @@ d'expérience reproductibles.
   Photon Number Splitting, Trojan Horse) et leurs contre-mesures.
   Sans données ni cibles réelles.
 
-- Attaques EV (rapport + notebook)
+
+### Offensive IA
+- Attaques EV (rapport + notebook), injection de séquences dans le système d'une borne de recharge. 
+
 
 ## Voir aussi
 
