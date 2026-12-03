@@ -9,11 +9,12 @@ configurations réelles, choix de durcissement commentés, et retours
 d'expérience reproductibles.
 
 ## Contenu
-
-- `configs/` — configurations durcies et annotées (nftables, SSH...)
-- `cyber/` — projets et expérimentations cyber
 - `writeups/` — retours d'expérience (sans données ni cibles réelles)
-- `docs/` — schémas d'architecture et choix de setup
+
+- [Factorisation RSA par l'algorithme de Shor (404CTF)](writeups/shor-rsa/) —
+  Implémentation complète de l'algorithme quantique de Shor (QFT, exponentiation
+  modulaire) aboutissant au déchiffrement d'un message RSA. Sans données ni cibles réelles.
+
 
 ## Voir aussi
 
