@@ -13,6 +13,13 @@ d'expérience reproductibles.
 
 ### Cryptographie post-quantique
 
+- [Cryptographie et apprentissage quantiques](writeups/quantique-404/) —
+  Implémentation de l'algorithme de Shor (factorisation RSA complète : QFT,
+  exponentiation modulaire, extraction de période), optimisation d'états
+  quantiques (fidélité cible atteinte en 3 portes sur 5 autorisées), et
+  entraînement d'un classifieur d'apprentissage machine quantique (QML) sur
+  circuit photonique jusqu'à 100 % de précision. Sans données ni cibles réelles.
+
 - [Factorisation RSA par l'algorithme de Shor](writeups/shor-rsa/) —
   Implémentation complète de l'algorithme quantique de Shor (QFT, exponentiation
   modulaire) aboutissant au déchiffrement d'un message RSA. Sans données ni cibles réelles.
