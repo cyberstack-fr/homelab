@@ -15,4 +15,4 @@ CodeGen-350M-mono Dataset de borne EPFL PCA + KMeans LSTM autoencoder
 
 Contenu :
 - rapport-recherche : reproduction complète, détection LSTM vs LLM+RAG.
-- notebook-exploit :injection de session malveillante et détection descriptive.
+- pipeline-exploit :injection de session malveillante et détection descriptive.
