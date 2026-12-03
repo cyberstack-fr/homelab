@@ -27,6 +27,13 @@ d'expérience reproductibles.
   entraînement d'un classifieur d'apprentissage machine quantique (QML) sur
   circuit photonique jusqu'à 100 % de précision. Sans données ni cibles réelles.
 
+- [Informatique quantique : du qubit à l'apprentissage (404CTF, DGSE)](writeups/quantique-404/) —
+  Série complète : fondamentaux quantiques (portes, mesure, intrication),
+  téléportation quantique d'un état (protocole à paire intriquée), implémentation
+  de l'algorithme de Shor (factorisation RSA : QFT, extraction de période),
+  optimisation d'états (fidélité 100 % en 3 portes sur 5), et entraînement d'un
+  classifieur quantique (QML) jusqu'à 100 % de précision. Sans données ni cibles réelles.
+
 - [Factorisation RSA par l'algorithme de Shor](writeups/shor-rsa/) —
   Implémentation complète de l'algorithme quantique de Shor (QFT, exponentiation
   modulaire) aboutissant au déchiffrement d'un message RSA. Sans données ni cibles réelles.
