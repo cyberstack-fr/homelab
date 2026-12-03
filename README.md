@@ -17,7 +17,7 @@ d'expérience reproductibles.
 
 ## Voir aussi
 
-- [IA-lab](https://github.com/cyberstack-fr/IA-lab) — Systèmes d'IA d'entreprise.
+- [IA-lab](https://github.com/cyberstack-fr/solutions-ia.git) — Systèmes d'IA d'entreprise.
 - [Cyberstack](https://www.cyberstack.fr) — Conseil cyber et IA pour TPE/PME.
 
 ## Avertissement
