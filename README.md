@@ -50,6 +50,13 @@ d'expérience reproductibles.
   amplification de confidentialité, et simulation à l'échelle (10 000 bits).
   Sans données ni cibles réelles.
 
+- [QKD : distribution quantique de clés](writeups/qkd-cyberq/) —
+  Simulations complètes du protocole BB84 : construction de clé partagée,
+  détection d'interception par le QBER, correction d'erreurs Cascade,
+  amplification de confidentialité, attaques contre BB84 (Intercept-Resend,
+  Photon Number Splitting, Trojan Horse) et leurs contre-mesures.
+  Sans données ni cibles réelles.
+
 ## Voir aussi
 
 - [Solutions-ia](https://github.com/cyberstack-fr/solutions-ia.git) — Systèmes d'IA d'entreprise proposés par Cyberstack.
