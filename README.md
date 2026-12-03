@@ -57,6 +57,8 @@ d'expérience reproductibles.
   Photon Number Splitting, Trojan Horse) et leurs contre-mesures.
   Sans données ni cibles réelles.
 
+- Attaques EV (rapport + notebook)
+
 ## Voir aussi
 
 - [Solutions-ia](https://github.com/cyberstack-fr/solutions-ia.git) — Systèmes d'IA d'entreprise proposés par Cyberstack.
