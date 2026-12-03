@@ -1,7 +1,6 @@
 # Home Lab — Cyberstack
 
-Atelier d'infrastructure et d'expérimentation cyber : virtualisation,
-durcissement, supervision et pratique offensive encadrée (labs, challenges).
+Atelier d'infrastructure et d'expérimentation cyber.
 
 ## Pourquoi ce lab
 
