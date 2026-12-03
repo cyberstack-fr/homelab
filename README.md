@@ -16,7 +16,7 @@ Atelier d'infrastructure et d'expérimentation cyber.
 
 ### Projets
 
-- [Niveau de liquide dans un récipient](projects/cuve-eau/) — ESP8266 + sonar : niveau, volume, autonomie et historique servis par la carte (API JSON), active 18h-22h uniquement.
+- [Niveau de liquide dans un récipient](projects/cuve-eau/) — ESP8266 + capteur ultrason étanche : niveau, volume, autonomie et historique visible sur page web.
 
 ## Voir aussi
 
