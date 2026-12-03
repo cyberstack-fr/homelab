@@ -19,9 +19,10 @@ conformité (RGPD, AI Act, CRA) et sécurité technique.
 - **Conformité** : RGPD, AIPD, AI Act — exigences intégrées dès la conception
 - **Pérennité** : pas d'abonnement black-box, un système que l'entreprise garde
 
-## Projet phare : <NOM DU PRODUIT>
-
-<Une phrase : ce que fait le produit, pour qui.>
+## Systèmes d'IA
+### SystèmeCe qu'il fait
+< CyberGuard IA : Détecte les incidents sur votre controleur de domaine et alerte automatiquement les équipes cyber.>
+< Assistant IA local : Assistant conversationnel avec LLM local, les données ne sortent pas de l'entreprise.>
 Interface graphique complète, exécution locale, données maîtrisées.
 
 → [Détails du projet](projects/<nom>/)
@@ -35,18 +36,6 @@ Interface graphique complète, exécution locale, données maîtrisées.
 
 Chaque projet suit le même fil : besoin → méthodo → conception →
 audit → conformité. Voir [docs/](docs/).
-
-## Contenu du dépôt
-
-- `projects/` — systèmes IA : architecture, schémas, résultats
-- `configs/` — configurations durcies et annotées (nftables, SSH...)
-- `docs/` — méthodologie, schémas d'architecture, choix de setup
-
-## Avertissement
-
-Contenu volontairement sanitized : aucune donnée réelle, aucun secret.
-Les systèmes propriétaires sont documentés publiquement dans leurs
-principes, pas dans leur intégralité.
 
 ---
 **Cyberstack** — conseil cyber et IA pour TPE/PME · [cyberstack.fr](https://www.cyberstack.fr)
