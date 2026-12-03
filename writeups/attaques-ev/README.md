@@ -32,10 +32,9 @@ recréé l'aiguille enfouie dans des bottes de foin !
 Amis agriculteurs de Détroit, Michigan, honneur à vous.
 
 ## Références
-
 - article-honnalli-farooq.pdf — l'article de référence — Détection LLM+RAG des attaques sur bornes VE
 - Dataset : ACN-Data EPFL (borne de recharge), pipeline PCA + KMeans, LSTM autoencoder
 
 ## Contenu
-
 - `rapport-recherche.pdf` — reproduction complète, détection LSTM vs LLM+RAG.
+- article-honnalli-farooq.pdf — l'article de référence (Honnalli & Farooq).
