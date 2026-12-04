@@ -11,7 +11,7 @@ Atelier d'infrastructure et d'expérimentation cyber.
 ## Write-ups
 
 - [AEGIS - détournement de drone — COMCYBER 26 (NC, en cours)](writeups/aegis/) — MAVLink-like cassé, prise de contrôle de l'aéronef.
-- [ICARE — forensic — COMCYBER 26 (NC, en cours)](writeups/icare/) — reconstruction de chronologie après incident.
+- [ICARE — forensic — COMCYBER 26 (NC, en cours)](writeups/icare/) — reconstruction de la chaîne d'attaque après incident.
 - [Contact perdu - RSA cassé — COMCYBER 25](writeups/contact-perdu/) — cryptanalyse d'un message chiffré.
 - [Quantique 404CTF-DGSE 26](writeups/quantique-404/) — téléportation, Shor (RSA cassé), états optimisés, classifieur QML à 100 %.
 - [QKD — BB84](writeups/qkd-cyberq/) — distribution quantique de clés - protocole BB84, détection d'interception, attaques et contre-mesures.
