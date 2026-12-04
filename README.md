@@ -13,7 +13,7 @@ Atelier d'infrastructure et d'expérimentation cyber.
 - [AEGIS - détournement de drone — COMCYBER-26 (en cours)](writeups/aegis/) — protocole MAVLink-like cassé (checksum, rejeu), prise de contrôle du véhicule.
 - [ICARE — forensic — COMCYBER-26 (en cours)](writeups/icare/) — reconstruction de chronologie après incident.
 - [Contact perdu - RSA cassé — COMCYBER25](writeups/contact-perdu/) — cryptanalyse d'un message chiffré.
-- [Quantique 404CTF26 - DGSE](writeups/quantique-404/) — téléportation, Shor (RSA cassé), états optimisés, classifieur QML à 100 %.
+- [Quantique 404CTF-26 - DGSE](writeups/quantique-404/) — téléportation, Shor (RSA cassé), états optimisés, classifieur QML à 100 %.
 - [QKD — BB84](writeups/qkd-cyberq/) — distribution quantique de clés - protocole BB84, détection d'interception, attaques et contre-mesures.
 - [Attaques EV](writeups/attaques-ev/) — surcharge, vol d'énergie et fraude de facturation sur bornes de recharge VE. Une IA attaque et ses logs, le dataset est enrichi par ses logs,  une autre IA détecte par LSTM vs LLM+RAG.
 
